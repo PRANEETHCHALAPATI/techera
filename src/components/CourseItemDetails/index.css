@@ -1,0 +1,62 @@
+.details-page {
+  min-height: 100vh;
+  font-family: Roboto, sans-serif;
+  color: #1e293b;
+  background: #fff;
+}
+.details-header {
+  background: #f1f5f9;
+  padding: 18px 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+.logo {
+  height: 36px;
+}
+.loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 90px);
+}
+.details-content {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+.course-hero {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.details-content h1 {
+  font-size: 28px;
+  margin: 0 0 12px 0;
+}
+.details-content p {
+  color: #475569;
+  line-height: 1.6;
+}
+.failure-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px;
+  text-align: center;
+}
+.failure-image {
+  width: 240px;
+  max-width: 60%;
+}
+.retry-button {
+  background: #4656a1;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
